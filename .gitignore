@@ -1,0 +1,10 @@
+target/
+out/
+bin/
+*.class
+
+.idea/
+*.iml
+
+.DS_Store
+*.log
